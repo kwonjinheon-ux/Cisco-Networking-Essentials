@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="영어와 한국어로 학습하는 IT Essentials 퀴즈">
+  <title>IT Essentials Quiz Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="처음으로" data-i18n-aria="home">
+        <span class="brand-mark">Q</span>
+        <span>
+          <strong>Quiz Lab</strong>
+          <small>IT Essentials</small>
+        </span>
+      </a>
+      <div class="language-switch" role="group" aria-label="언어 선택" data-i18n-aria="language">
+        <button class="lang-btn" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="ko">한글</button>
+        <button class="lang-btn active" data-lang="both">EN + 한글</button>
+      </div>
+    </header>
+
+    <main>
+      <section id="start-screen" class="screen active">
+        <div class="hero">
+          <div class="hero-copy">
+            <span class="eyebrow" data-i18n="heroEyebrow">6 QUIZ MODES · 313 STUDY QUESTIONS · BILINGUAL</span>
+            <h1 data-i18n-html="heroTitle">외우는 공부보다<br><em>이해하는 퀴즈.</em></h1>
+            <p data-i18n="heroDescription">Windows, 보안, 모바일, 운영체제 핵심 문제를 영어 원문과 쉬운 한국어 해설로 학습하세요.</p>
+            <a class="primary-btn hero-scroll-btn" href="#quiz-sets"><span data-i18n="chooseSet">단락 선택하기</span> <span>↓</span></a>
+          </div>
+
+          <div class="hero-card" aria-hidden="true">
+            <div class="mini-card card-back">
+              <span>WINDOWS</span>
+              <b>BOOTMGR?</b>
+            </div>
+            <div class="mini-card card-front">
+              <div class="mini-top">
+                <span>QUESTION 09</span>
+                <span class="mini-pill">CHOOSE 2</span>
+              </div>
+              <h3>BOOTMGR is missing</h3>
+              <div class="fake-option correct"><i></i> bootrec /fixboot</div>
+              <div class="fake-option"><i></i> chkdsk /F /R</div>
+              <div class="mini-progress"><span></span></div>
+            </div>
+          </div>
+        </div>
+
+        <section id="quiz-sets" class="quiz-set-section">
+          <div class="section-heading set-heading">
+            <div>
+              <span class="eyebrow" data-i18n="chooseModuleEyebrow">CHOOSE A QUIZ</span>
+              <h2 data-i18n="chooseModule">학습할 문제를 선택하세요</h2>
+            </div>
+            <p data-i18n="moduleDescription">각 퀴즈는 별도로 채점되며, 틀린 문제만 다시 풀 수 있습니다.</p>
+          </div>
+          <div class="quiz-set-grid">
+            <article class="set-card set-card-one">
+              <div class="set-card-top">
+                <span class="set-number">01</span>
+                <span class="set-count">61 QUESTIONS</span>
+              </div>
+              <span class="set-label">PRACTICE FINAL · MODULES 1–9</span>
+              <h3 data-set-title="1">단락 1</h3>
+              <p data-set-description="1">기존 문제와 추가 연습문제를 통합한 문제 해결, 클라우드, 하드웨어, 네트워크 종합 연습</p>
+              <div class="set-tags"><span>Troubleshooting</span><span>Cloud</span><span>Network</span></div>
+              <div class="set-actions">
+                <button class="primary-btn set-start-btn" data-set="1"><span data-i18n="startAll">전체 시작</span> <span>→</span></button>
+                <button class="text-btn set-quick-btn" data-set="1" data-i18n="quickPractice">10문제 연습</button>
+              </div>
+            </article>
+            <article class="set-card set-card-two">
+              <div class="set-card-top">
+                <span class="set-number">02</span>
+                <span class="set-count">65 QUESTIONS</span>
+              </div>
+              <span class="set-label">FINAL EXAM · MODULES 1–9</span>
+              <h3 data-set-title="2">단락 2</h3>
+              <p data-set-description="2">기존 문제와 추가 연습문제를 통합한 하드웨어, 프린터, 네트워크, BIOS와 안전 관리</p>
+              <div class="set-tags"><span>Hardware</span><span>Network</span><span>Printer</span></div>
+              <div class="set-actions">
+                <button class="primary-btn set-start-btn" data-set="2"><span data-i18n="startAll">전체 시작</span> <span>→</span></button>
+                <button class="text-btn set-quick-btn" data-set="2" data-i18n="quickPractice">10문제 연습</button>
+              </div>
+            </article>
+            <article class="set-card set-card-three">
+              <div class="set-card-top">
+                <span class="set-number">03</span>
+                <span class="set-count">67 QUESTIONS</span>
+              </div>
+              <span class="set-label">FINAL EXAM · SYSTEMS</span>
+              <h3 data-set-title="3">단락 3</h3>
+              <p data-set-description="3">기존 문제와 추가 연습문제를 통합한 Windows, 보안, Linux, 모바일과 고객 지원</p>
+              <div class="set-tags"><span>Windows</span><span>Security</span><span>Mobile</span></div>
+              <div class="set-actions">
+                <button class="primary-btn set-start-btn" data-set="3"><span data-i18n="startAll">전체 시작</span> <span>→</span></button>
+                <button class="text-btn set-quick-btn" data-set="3" data-i18n="quickPractice">10문제 연습</button>
+              </div>
+            </article>
+            <article class="set-card set-card-four">
+              <div class="set-card-top">
+                <span class="set-number">04</span>
+                <span class="set-count">70 QUESTIONS</span>
+              </div>
+              <span class="set-label">FINAL EXAM · MODULES 10–14</span>
+              <h3 data-set-title="4">단락 4</h3>
+              <p data-set-description="4">기존 문제와 추가 연습문제를 통합한 Windows 배포, 파일 시스템, 보안과 모바일 관리</p>
+              <div class="set-tags"><span>Windows</span><span>Security</span><span>Linux</span></div>
+              <div class="set-actions">
+                <button class="primary-btn set-start-btn" data-set="4"><span data-i18n="startAll">전체 시작</span> <span>→</span></button>
+                <button class="text-btn set-quick-btn" data-set="4" data-i18n="quickPractice">10문제 연습</button>
+              </div>
+            </article>
+            <article class="set-card set-card-random">
+              <div class="set-card-top">
+                <span class="set-number">R</span>
+                <span class="set-count">50 QUESTIONS</span>
+              </div>
+              <span class="set-label">ALL MODULES · RANDOM EXAM</span>
+              <h3 data-set-title="5">통합 랜덤 50</h3>
+              <p data-set-description="5">단락 1–4의 통합 263문항에서 매번 무작위로 50문제를 출제합니다.</p>
+              <div class="set-tags"><span>Random</span><span>All Modules</span><span>Exam</span></div>
+              <div class="set-actions">
+                <button class="primary-btn set-start-btn" data-set="5"><span data-i18n="newRandomExam">새 랜덤 시험</span> <span>→</span></button>
+              </div>
+            </article>
+            <article class="set-card set-card-applied">
+              <div class="set-card-top">
+                <span class="set-number">A</span>
+                <span class="set-count">50 QUESTIONS</span>
+              </div>
+              <span class="set-label">SCENARIO · APPLIED PRACTICE</span>
+              <h3 data-set-title="6">응용문제 50</h3>
+              <p data-set-description="6">실제 기술 지원 상황을 바탕으로 개념을 조합해 해결하는 새로운 문제입니다.</p>
+              <div class="set-tags"><span>Scenario</span><span>Applied</span><span>Challenge</span></div>
+              <div class="set-actions">
+                <button class="primary-btn set-start-btn" data-set="6"><span data-i18n="startAll">전체 시작</span> <span>→</span></button>
+                <button class="text-btn set-quick-btn" data-set="6" data-i18n="quickPractice">10문제 연습</button>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <div class="feature-grid">
+          <article>
+            <span class="feature-number">01</span>
+            <h3 data-i18n="feature1Title">한영 동시 학습</h3>
+            <p data-i18n="feature1Body">영어 원문과 자연스러운 한국어 번역을 나란히 확인합니다.</p>
+          </article>
+          <article>
+            <span class="feature-number">02</span>
+            <h3 data-i18n="feature2Title">쉬운 해설과 암기법</h3>
+            <p data-i18n="feature2Body">왜 정답인지 이해하고, 시험장에서 떠올릴 키워드를 익힙니다.</p>
+          </article>
+          <article>
+            <span class="feature-number">03</span>
+            <h3 data-i18n="feature3Title">오답만 다시 풀기</h3>
+            <p data-i18n="feature3Body">결과 화면에서 틀린 문제만 모아 바로 재도전할 수 있습니다.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="quiz-screen" class="screen">
+        <div class="quiz-header">
+          <div>
+            <span id="set-title" class="set-context">단락 1</span>
+            <span id="question-counter" class="eyebrow">QUESTION 01 / 45</span>
+            <h2 id="category-title">Operating Systems</h2>
+          </div>
+          <div class="score-chip">
+            <span data-i18n="currentScore">현재 점수</span>
+            <strong id="live-score">0</strong>
+          </div>
+        </div>
+
+        <div class="progress-track" aria-label="퀴즈 진행률" data-i18n-aria="quizProgress">
+          <span id="progress-bar"></span>
+        </div>
+
+        <article class="question-card">
+          <div id="question-type" class="question-type">하나를 선택하세요</div>
+          <div id="question-text"></div>
+          <div id="answer-area" class="answer-list"></div>
+          <div id="feedback" class="feedback" aria-live="polite"></div>
+          <div class="question-actions">
+            <button id="quit-btn" class="secondary-btn" data-i18n="quit">나가기</button>
+            <button id="check-btn" class="primary-btn">정답 확인</button>
+            <button id="next-btn" class="primary-btn hidden">다음 문제 <span>→</span></button>
+          </div>
+        </article>
+      </section>
+
+      <section id="result-screen" class="screen">
+        <div class="result-hero">
+          <div class="result-ring" id="result-ring">
+            <strong id="result-percent">0%</strong>
+            <span>FINAL SCORE</span>
+          </div>
+          <div class="result-copy">
+            <span class="eyebrow" data-i18n="quizComplete">QUIZ COMPLETE</span>
+            <h2 id="result-title">수고하셨습니다!</h2>
+            <p id="result-summary"></p>
+            <div class="result-actions">
+              <button id="retry-wrong-btn" class="primary-btn">오답 다시 풀기</button>
+              <button id="restart-btn" class="secondary-btn" data-i18n="restart">처음부터 다시</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <div><span data-i18n="correctStat">정답</span><strong id="correct-stat">0</strong></div>
+          <div><span data-i18n="wrongStat">오답</span><strong id="wrong-stat">0</strong></div>
+          <div><span data-i18n="totalStat">총 문제</span><strong id="total-stat">0</strong></div>
+        </div>
+
+        <div class="review-section">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">REVIEW</span>
+              <h2 data-i18n="reviewTitle">문제별 결과</h2>
+            </div>
+            <button id="toggle-review-btn" class="text-btn">전체 펼치기</button>
+          </div>
+          <div id="review-list" class="review-list"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>IT Essentials Quiz Lab</span>
+      <span>Learn · Understand · Remember</span>
+    </footer>
+  </div>
+
+  <script src="quiz-data.js"></script>
+  <script src="quiz-data-2.js"></script>
+  <script src="quiz-data-3.js"></script>
+  <script src="quiz-data-4.js"></script>
+  <script src="quiz-data-applied.js"></script>
+  <script src="quiz-data-extra.js"></script>
+  <script src="quiz-data-extra-2.js"></script>
+  <script src="quiz-data-extra-3.js"></script>
+  <script src="quiz-data-extra-4.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
